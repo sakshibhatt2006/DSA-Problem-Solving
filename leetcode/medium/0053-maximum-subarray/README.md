@@ -9,7 +9,7 @@ Given an integer array `nums`, find the subarray with the largest sum, and retur
  
 
 Original
-Python3
+Python
  **Example 1:** 
 
 ```
@@ -51,9 +51,9 @@ Explanation: The subarray [5,4,-1,7,8] has the largest sum 23.
 ## Solution
 
 **Language:** Python  
-**Runtime:** 47 ms (beats 19.56%)  
-**Memory:** 31.2 MB (beats 54.16%)  
-**Submitted:** 2026-12-26T08:37:24.030Z  
+**Runtime:** 102 ms (beats 26.21%)  
+**Memory:** 21.3 MB (beats 31.41%)  
+**Submitted:** 2026-12-30T15:15:42.501Z  
 
 ```py
 class Solution(object):
